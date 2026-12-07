@@ -6,7 +6,7 @@ export default function Photo({ src, alt, position = 'center', eager = false, cl
   return (
     <img
       className={`photo ${className}`}
-      src={`/assets/${src}`}
+      src={`${import.meta.env.BASE_URL}assets/${src}`}
       alt={alt}
       width="1672"
       height="941"
