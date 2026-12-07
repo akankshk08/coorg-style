@@ -10,8 +10,10 @@ import '@fontsource/great-vibes/latin-400.css';
 import '@fontsource/montserrat/latin-400.css';
 import '@fontsource/montserrat/latin-500.css';
 import './styles/base.css';
-import './styles/scenes.css';
-import './styles/details.css';
+import './styles/opening.css';
+import './styles/story.css';
+import './styles/ceremony.css';
+import './styles/celebration.css';
 import App from './App.jsx';
 
 createRoot(document.getElementById('root')).render(
