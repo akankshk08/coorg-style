@@ -1,0 +1,6 @@
+html,body{margin:0;height:100%;background:#3B241B;color:#F4EBDD;font-family:Georgia,'Times New Roman',serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;box-sizing:border-box}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;color:#C4A16A}
+h1{font-weight:400;font-size:clamp(1.8rem,6vw,3rem);margin:.5rem 0 1rem}
+a{margin-top:1.5rem;color:#3B241B;background:#C4A16A;padding:.9rem 1.6rem;text-decoration:none;letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;font-family:Arial,sans-serif}
+a:focus-visible{outline:2px solid #FFF9F0;outline-offset:3px}
